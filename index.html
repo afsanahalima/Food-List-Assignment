@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Food Cards Fetching App</title>
+  <link rel="stylesheet" href="stylesheet/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-100">
+  <main class="flex flex-col justify-center items-center min-h-screen p-4">
+    <header class="header">
+      <h1>Get Food list based on Country</h1>
+    </header>
+
+    <form id="searchForm" class="search-form" aria-label="Search meals by country">
+      <label for="countryInput" class="input-label  rounded xl"></label>
+      <input type="text" autocomplete="off" placeholder="British" class="input outline-2 outline-green-400 rounded xl">
+      <button type="submit" id="searchBtn" class="btn">Search</button>
+    </form>
+
+    <!-- Cards container -->
+    <div class="container"></div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
