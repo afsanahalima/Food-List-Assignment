@@ -27,6 +27,11 @@ async function food(){
 
     container.innerHTML="";
 
+    if(meals.length===0){
+      container.innerHTML="<p>No meals.</p>";
+      return;
+    }
+
     meals.forEach(meal=>{
       container.appendChild(createMealCard(meal));
     });
